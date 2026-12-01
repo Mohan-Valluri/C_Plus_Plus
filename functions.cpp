@@ -858,7 +858,7 @@ int main(){
 }*/
 
 
-// Write a function that takes a number and returns the largest digit in ittt.
+// Write a function that takes a number and returns the largest digit in itttt.
 /*#include <iostream>
 using namespace std;
 
