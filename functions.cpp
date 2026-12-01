@@ -831,7 +831,7 @@ int main() {
 
 
 
-//Write a function that takes an integer and returns the sum of factorials of its digits.
+//Write a function that takes an integer and returns the sum of factorials of its digits. 
 /*#include<iostream>
 using namespace std ;
 int factt(int num){
