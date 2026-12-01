@@ -299,7 +299,7 @@ int main() {
 
 
 
-//Read an integer and print the result after incrementing it using pre-increment and post-increment, showing the differencee.
+//Read an integer and print the result after inccrementing it using pre-increment and post-increment, showing the differencee.
 /*#include <iostream>
 using namespace std;
 int main() {
