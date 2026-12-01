@@ -238,7 +238,7 @@ int main() {
         if(num == -1){
             break;
         }
-        else{
+        else{  
         sum = sum + num;
         count ++;
         }
