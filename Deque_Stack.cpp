@@ -290,7 +290,7 @@ int main(){
         cout << x << " ";
 }*/
 
-
+  
 
 //Given a deque of integers, removee all elements that are smaller than the element immediately before them (keeep only elements that maintain a non-decreasing order).
 /*
