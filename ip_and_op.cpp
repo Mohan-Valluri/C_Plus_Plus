@@ -224,7 +224,7 @@ int main() {
     return 0;
 }*/
 
-//Read multiple integers until the user enters -1, then print the sum and count of entered numbers.
+//Read multiple integers until the user enters -1, then print the sum and count of entered numberss.
 /*#include <iostream>
 using namespace std;
 
