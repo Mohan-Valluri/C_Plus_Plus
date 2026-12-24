@@ -307,7 +307,7 @@ int main() {
 
     cout << "Electricity Bill = " << bill;
 
-    return 0;
+    return 0;    
 }*/
 
 
