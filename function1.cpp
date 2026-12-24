@@ -16,7 +16,7 @@ int main()
 #include <iostream>
 using namespace std;
 void square(int n) {
-    cout << "Square="<< n * n;
+    cout << "Square="<< n * n;  
 }
 int main() \
 {
